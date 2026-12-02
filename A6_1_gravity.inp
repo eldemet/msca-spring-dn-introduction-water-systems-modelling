@@ -1,0 +1,55 @@
+[TITLE]
+Exercise A6.1 - Gravity main A-E
+
+[JUNCTIONS]
+;ID   Elev   Demand   Pattern
+ B'    33      0       
+ B     28      0       
+ C     28      0       
+ D     29      0       
+ E     32      5       
+
+[RESERVOIRS]
+;ID   Head   Pattern
+ A     40
+
+[PIPES]
+;ID  Node1  Node2  Length  Diameter  Roughness  MinorLoss  Status
+ P1   A     B'    345     125      120   0   Open
+ P2   B'    B     100     125      120   0   Open
+ P3   B     C     330     125      120   0   Open
+ P4   C     D     30      125      120   0   Open
+ P5   D     E     160     125      120   0   Open
+
+[TIMES]
+ Duration 0:00
+ Hydraulic Timestep 1:00
+ Quality Timestep 0:05
+ Pattern Timestep 1:00
+ Report Timestep 1:00
+ Report Start 0:00
+ Start ClockTime 12 am
+ Statistic NONE
+
+[OPTIONS]
+ Units LPS
+ Headloss H-W
+ Quality NONE
+ Trials 40
+ Accuracy 0.001
+ Demand Model DDA
+
+[REPORT]
+ Status Yes
+ Summary No
+
+[COORDINATES]
+;Node  X  Y
+ A     0       0
+ B'    345     0
+ B     445     0
+ C     680     235
+ D     760     320
+ E     920     280
+
+[END]
